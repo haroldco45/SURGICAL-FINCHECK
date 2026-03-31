@@ -1,34 +1,69 @@
-Guía de Usuario
-¿De dónde se sacan los datos?
-Para que el análisis sea real, debes extraer estos datos del Balance General y del Estado de Resultados al cierre del último mes o año:
+# 🩺 SURGICAL FINCHECK - VIBRAS POSITIVAS HM
 
-ERP / Contabilidad: Pide un balance de prueba detallado.
+**Surgical FinCheck** es una aplicación web de análisis financiero de alta precisión diseñada para realizar una "autopsia" de la salud contable de una empresa. Utiliza modelos predictivos estadísticos para determinar el riesgo de quiebra o bancarrota antes de que los síntomas sean terminales.
 
-Activo Corriente: Efectivo + Bancos + Cuentas por cobrar a corto plazo + Inventarios.
+---
 
-Pasivo Corriente: Deudas que vencen en menos de 12 meses.
+## 📋 GUÍA PASO A PASO
 
-EBIT: Es la utilidad antes de impuestos e intereses (se encuentra en el estado de resultados).
+1. **Recolección de Tejido (Datos):** Obtenga el Balance General y el Estado de Resultados más reciente de la empresa.
+2. **Carga de Parámetros:** Ingrese los valores en los campos correspondientes (Activos, Pasivos, Ventas, EBIT).
+3. **Ejecución Quirúrgica:** Haga clic en el botón "EJECUTAR ANÁLISIS QUIRÚRGICO".
+4. **Diagnóstico:** Revise el panel de resultados. Si aparece el mensaje en **ROJO**, la intervención debe ser inmediata.
 
-Guía de Significados
-Prueba de Ácido: Mide la capacidad de pagar deudas sin vender el inventario. Si es menor a 1, la empresa depende de vender mercancía hoy mismo para no quedar mal.
+---
 
-Z-Score de Altman: Es una combinación de 5 ratios que predicen la bancarrota. Ha demostrado una precisión del 72-80% en predecir quiebras.
+## 🛠️ SIGNIFICADO DE LAS HERRAMIENTAS DE ANÁLISIS
 
-Capital de Trabajo: Es el "pulmón" financiero. Si es negativo, la empresa está operando con dinero de sus proveedores o bancos de forma peligrosa.
+La app procesa los datos a través de los siguientes indicadores críticos:
 
-3. Interpretación de Resultados
-Z < 1.81 (CRÍTICO - ROJO): La empresa tiene una probabilidad muy alta de entrar en quiebra en menos de 24 meses. Es una emergencia financiera.
+| Herramienta | Función | Meta Ideal |
+| :--- | :--- | :--- |
+| **Altman Z-Score** | Predice la probabilidad de quiebra en los próximos 2 años. | > 2.99 |
+| **Prueba de Ácido** | Capacidad de pago inmediata sin depender de la venta de inventarios. | > 1.0 |
+| **Capital de Trabajo** | Dinero disponible para operar después de pagar deudas urgentes. | Mayor a 0 |
+| **EBIT (Margen)** | Mide la eficiencia operativa pura de la empresa. | Positivo y Creciente |
 
-1.81 < Z < 2.99 (ZONA GRIS): No hay quiebra inminente, pero hay señales de debilidad. Un mal semestre podría llevarla al colapso.
+---
 
-Z > 3.0 (ZONA SEGURA): Financieramente sana.
+## 📊 ORIGEN DE LOS DATOS (¿Dónde sacarlos?)
 
-Soluciones Generales:
-Si falta liquidez: Factorización de cartera (vender las facturas para tener efectivo ya).
+Para alimentar la app, extraiga la información de las siguientes fuentes contables:
 
-Si el Z-Score es bajo: Evaluar si hay demasiada deuda frente al capital propio (desapalancamiento).
+* **Activo Corriente:** Balance General (Efectivo + Bancos + Cuentas por Cobrar + Inventarios).
+* **Pasivo Corriente:** Balance General (Deudas y obligaciones con vencimiento menor a 1 año).
+* **Activos Totales:** Suma total de activos (Corrientes + Fijos).
+* **Patrimonio:** Balance General (Capital social + Reservas).
+* **Ventas Netas:** Estado de Resultados (Ingresos totales menos devoluciones).
+* **EBIT (Utilidad Operativa):** Estado de Resultados (Utilidad antes de intereses e impuestos).
+* **Utilidades Retenidas:** Patrimonio (Utilidades acumuladas de ejercicios anteriores).
 
-Si las ventas son altas pero el EBIT bajo: Problema de costos operativos. Se requiere un "recorte quirúrgico" de nómina o gastos administrativos.
+---
 
-App desarrollada por Vibras Positivas HM | Derechos de Autor (3117700431)
+## 🚩 INTERPRETACIÓN DE RESULTADOS
+
+### 🚨 ESTADO CRÍTICO (Z-Score < 1.81)
+**Significado:** La empresa tiene un pie en la bancarrota. El flujo de caja es insuficiente para sostener la estructura de deuda actual.
+**Acciones Urgentes:**
+* Venta de activos improductivos para generar liquidez inmediata.
+* Reestructuración agresiva de pasivos con entidades bancarias.
+* Inyección de capital fresco por parte de los socios.
+
+### ⚠️ ZONA GRIS (1.81 - 2.99)
+**Significado:** La empresa es vulnerable. Un choque externo (baja en ventas, subida de tasas) podría enviarla a la zona crítica.
+**Acciones:** Optimizar costos operativos y acelerar el recaudo de cartera.
+
+### ✅ ESTADO SALUDABLE (Z-Score > 3.0)
+**Significado:** Solidez financiera. La estructura de capital es equilibrada y la operación es rentable.
+
+---
+
+## 📧 CRÉDITOS Y CONTACTO
+
+**App desarrollada por:** Vibras Positivas HM  
+**Derechos de Autor:** Harold Marín  
+**Contacto:** 3117700431  
+**Ubicación:** Caucasia, Antioquia, Colombia  
+
+---
+*Este software es una herramienta de apoyo y no sustituye el juicio profesional de un auditor o perito financiero.*
